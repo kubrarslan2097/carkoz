@@ -1,0 +1,7 @@
+# Çarkoz
+
+Çark + Oyun + Zekâ. Arkadaşlarla telefondan oynanan bilgi ve çizim yarışması.
+
+Oynamak için: https://kubrarslan2097.github.io/carkoz/
+
+Biri "Yeni oda kur" der, davet linkini paylaşır; diğerleri linki açıp adını yazarak katılır. Üyelik gerekmez.
